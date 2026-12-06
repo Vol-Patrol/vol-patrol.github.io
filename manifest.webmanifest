@@ -1,5 +1,5 @@
 {
- "name": "VolPatrol: LEO Field Kit (SAMPLE)",
+ "name": "VolPatrol: LEO Field Kit",
  "short_name": "VolPatrol",
  "id": "./",
  "start_url": "./",
@@ -8,7 +8,7 @@
  "orientation": "portrait",
  "background_color": "#1f1f1f",
  "theme_color": "#002868",
- "description": "Field paperwork for Tennessee officers. SAMPLE only: made-up data, nothing is saved or sent.",
+ "description": "Field paperwork for Tennessee officers. Works offline; nothing typed is saved or sent.",
  "icons": [
   {
    "src": "icons/icon-192.png",
