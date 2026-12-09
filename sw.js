@@ -1,5 +1,5 @@
 // VolPatrol offline worker. Caches the app's own files only; never form data.
-const CACHE = 'volpatrol-af332247e0d0';
+const CACHE = 'volpatrol-62b2addca16b';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png', 'icons/favicon-32.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
