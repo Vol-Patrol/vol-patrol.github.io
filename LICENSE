@@ -1,4 +1,11 @@
-Copyright (c) 2026 VolPatrol. All rights reserved.
+Copyright (c) 2026 VolPatrol. All rights reserved in VolPatrol's own code, text and design.
 
 This app and its code may be used only as offered at https://vol-patrol.github.io.
-No copying, changing or redistributing without written permission.
+No copying, changing or redistributing without written permission, except as GitHub's Terms of Service
+allow for public repositories (viewing and forking on GitHub).
+
+Third-party parts (PDF.js, core-js, Liberation Sans, the Foxit fonts from PDFium, DejaVu Sans) are not
+covered by this notice. They keep their own licences; see THIRD_PARTY_NOTICES.txt.
+Agency forms belong to the agencies that issued them. Statutes are public law.
+
+THE APP IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. See About and Legal in the app.

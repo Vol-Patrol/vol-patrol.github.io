@@ -8,7 +8,7 @@
  "orientation": "portrait",
  "background_color": "#1f1f1f",
  "theme_color": "#002868",
- "description": "Field paperwork for Tennessee officers. Works offline and sends nothing. Real cases are not saved on the phone.",
+ "description": "Field paperwork for Tennessee officers. Independent app, not official. Works offline and sends only what you share. Real cases are not saved on the phone.",
  "icons": [
   {
    "src": "icons/icon-192.png",
